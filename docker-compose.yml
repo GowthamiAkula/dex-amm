@@ -1,0 +1,10 @@
+version: "3.8"
+
+services:
+  app:
+    build: .
+    container_name: dex-amm
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: npm test
